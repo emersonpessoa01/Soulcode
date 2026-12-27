@@ -1,6 +1,13 @@
 <h3>Produtos</h3>
-<hr>
+<hr />
+<input
+  autofocus
+  type="text"
+  placeholder="Pesquisar produto..."
+  [(ngModel)]="query"
+/>
+<button (click)="pesquisar()">Pesquisar:{{ query }}</button>
 <app-produto></app-produto>
 <app-produto></app-produto>
 <app-produto></app-produto>
-<hr>
+<hr />
