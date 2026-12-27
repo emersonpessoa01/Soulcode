@@ -1,6 +1,6 @@
 <div>
   <p>{{ nomeDoProduto }}</p>
   <p>R$ {{ preco}}</p>
-  <img src="{{ linkImagem }}" alt="Imagem do produto">
+  <img [src]="linkImagem" alt="Imagem do produto" [width]="largura" [height]="altura">
   <button type="button">Comprar</button>
 </div>

@@ -9,5 +9,8 @@ import { Component } from "@angular/core";
 export class Produto {
   nomeDoProduto: string = "Produto Top";
   preco:number = 20.00;
-  linkImagem:string = "https://picsum.photos/200/300";
+  linkImagem:string = "https://picsum.photos/200";
+
+  largura: number = 50.0;
+  altura: number = 60.0;
 }
