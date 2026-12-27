@@ -6,4 +6,8 @@ import { Component } from "@angular/core";
   templateUrl: "./produto.html",
   styleUrl: "./produto.css"
 })
-export class Produto {}
+export class Produto {
+  nomeDoProduto: string = "Produto Top";
+  preco:number = 20.00;
+  linkImagem:string = "https://picsum.photos/200/300";
+}
