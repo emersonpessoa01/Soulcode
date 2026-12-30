@@ -8,8 +8,8 @@ import { FormsModule } from "@angular/forms";
   styleUrl: "./exercicio01.css"
 })
 export class Exercicio01 {
-  // Exercicio em aul [pause o video]: crie dois inputs
-  //receba umnome e um sbrenome e mostre no template;
+  // Exercicio em aula [pause o video]: crie dois inputs
+  //receba um nome e um sobrenome e mostre no template;
   //* A concatenação dos dois nomes
   // * As iniciais
   // * A soma do tamanho dos dois nome

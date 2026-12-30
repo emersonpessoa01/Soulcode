@@ -1,0 +1,24 @@
+@if (estaLigado) {
+  <p>O servidor está <b>ligado</b></p>
+} @else {
+  <p>O servidor está <b>desligado</b></p>
+}
+<button (click)="toggle()">Ligar/Desligar</button>
+<hr />
+<p>{{ counter }}</p>
+
+@if (counter > 10) {
+  <p>Maior que 10</p>
+} @else if (counter > 5) {
+  <p>Maior que 5</p>
+} @else {
+  <p>Menor ou igual a 5</p>
+}
+
+@if (counter % 2 === 0) {
+  <p>Par</p>
+} @else {
+  <p>Ímpar</p>
+}
+<button (click)="incrementar()">Incrementar</button>
+<button (click)="decrementar()">Decrementar</button>
