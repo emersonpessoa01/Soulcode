@@ -1,0 +1,55 @@
+.table-alunos {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+.table-alunos td,
+.table-alunos th {
+  border-right: 1px solid #ddd;
+  border-left: 1´x solid #ddd;
+  padding: 8px;
+}
+
+/* Fecha as bordas esquerda e direita sem duplicar */
+.table-alunos td:first-child,
+.table-alunos th:first-child {
+  border-left: 1px solid #ddd;
+}
+.table-alunos th {
+  border-top: 1px solid #ddd;
+  padding-block: 12px;
+  text-align: left;
+  background-color: #4caf50;
+  color: white;
+}
+/* Cantos arrendondados no topo (cabeçalho)*/
+.table-alunos thead tr th:first-child {
+  border-top-left-radius: 10px;
+}
+.table-alunos thead tr th:last-child {
+  border-top-right-radius: 10px;
+}
+
+/*  Cantos arrendondados na base (última linha do corpo) */
+.table-alunos tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+.table-alunos tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+.table-alunos tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.table-alunos tr:hover {
+  background-color: #ddd;
+  transition: background-color 0.4s ease;
+}
+.table-alunos td button {
+  background-color: #4caf50;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

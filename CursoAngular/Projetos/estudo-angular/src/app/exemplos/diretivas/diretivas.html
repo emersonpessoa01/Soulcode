@@ -22,3 +22,42 @@
 }
 <button (click)="incrementar()">Incrementar</button>
 <button (click)="decrementar()">Decrementar</button>
+
+<hr />
+<h4>Lista de compras</h4>
+<ul>
+  @for (item of listaCompras; track item) {
+    <li>{{ item }}</li>
+  }
+</ul>
+<hr />
+<table class="table-alunos">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Nome</th>
+      <th>E-mail</th>
+      <th>Média</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (aluno of alunos; track aluno.email; let i = $index) {
+      <tr>
+        <td>{{ i + 1 }}</td>
+        <td>{{ aluno.nome }}</td>
+        <td>{{ aluno.email }}</td>
+        <td>{{ aluno.media }}</td>
+        <td>
+          <button
+            [disabled]="aluno.media < 7"
+            type="button"
+            (click)="alertar(aluno)"
+          >
+            Alertar
+          </button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,4 +1,5 @@
 import { Component } from "@angular/core";
+import { Aluno } from "../aluno";
 
 @Component({
   selector: "app-diretivas",
@@ -9,6 +10,7 @@ import { Component } from "@angular/core";
 export class Diretivas {
   estaLigado: boolean = false;
   counter: number = 0;
+  listaCompras: string[] = ["Arroz", "Feijão", "Macarrão", "Carne", "Frango"];
 
   toggle() {
     this.estaLigado = !this.estaLigado;
@@ -20,5 +22,28 @@ export class Diretivas {
     if (this.counter > 0) {
       this.counter--;
     }
+  }
+
+  alunos: Aluno[] = [
+    {
+      nome: "Emerson Pessoa",
+      email: "eme@gmail.com",
+      media: 6.5
+    },
+    {
+      nome: "Nalva Pessoa",
+      email: "nalva@gmail.com",
+      media: 8.7
+    },
+    {
+      nome: "Samuel Pessoa",
+      email: "sam@gmail.com",
+      media: 10.0
+    }
+  ];
+  alertar(aluno: Aluno) {
+    alert(
+      `Aluno: ${aluno.nome} - Email: ${aluno.email} - Média: ${aluno.media}`
+    );
   }
 }
