@@ -61,3 +61,29 @@
     }
   </tbody>
 </table>
+
+<hr />
+<select [(ngModel)]="opcaoSelecionada">
+  <option [disabled]="opcoes" value="nenhum">Nenhum</option>
+  @for (opcao of opcoes; track opcao) {
+    <option [value]="opcao">{{ opcao }}</option>
+  }
+</select>
+@switch (opcaoSelecionada) {
+  @case ("gatinho") {
+    <img
+      ngSwitchCase="'gatinho'"
+      src="https://i.pinimg.com/236x/69/d4/0b/69d40b985b37a4f31fcb0296f37809e8.jpg"
+      alt="Imagem de gatinho"
+    />
+  }
+  @case ("cachorrinho") {
+    <img
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarwmJDw2Wd4oPdFumdgiyZK8bT_OYi9TQU_7HSK33Dg&s=10"
+      alt="Imagem de cachorrinho"
+    />
+  }
+  @default {
+    <p>Selecione uma opção</p>
+  }
+}

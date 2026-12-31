@@ -1,9 +1,10 @@
 import { Component } from "@angular/core";
 import { Aluno } from "../aluno";
+import { FormsModule } from "@angular/forms";
 
 @Component({
   selector: "app-diretivas",
-  imports: [],
+  imports: [FormsModule],
   templateUrl: "./diretivas.html",
   styleUrl: "./diretivas.css"
 })
@@ -46,4 +47,7 @@ export class Diretivas {
       `Aluno: ${aluno.nome} - Email: ${aluno.email} - Média: ${aluno.media}`
     );
   }
+  opcoes: string[] = ["gatinho", "cachorrinho", "passarinho", "peixinho"];
+
+  opcaoSelecionada: string = "nenhum";
 }
