@@ -7,7 +7,7 @@
 .table-alunos td,
 .table-alunos th {
   border-right: 1px solid #ddd;
-  border-left: 1´x solid #ddd;
+  border-left: 1px solid #ddd;
   padding: 8px;
 }
 
@@ -38,13 +38,13 @@
 .table-alunos tbody tr:last-child td:last-child {
   border-bottom-right-radius: 10px;
 }
-.table-alunos tr:nth-child(even) {
+/* .table-alunos tr:nth-child(even) {
   background-color: #f2f2f2;
-}
-.table-alunos tr:hover {
+} */
+/* .table-alunos tr:hover {
   background-color: #ddd;
   transition: background-color 0.4s ease;
-}
+} */
 .table-alunos td button {
   background-color: #4caf50;
   color: white;
@@ -53,3 +53,15 @@
   border-radius: 5px;
   cursor: pointer;
 }
+.table-alunos td button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.aprovado {
+  color: #4caf50;
+}
+.reprovado {
+  color: #f44336;
+  font-weight: bold;
+}
+

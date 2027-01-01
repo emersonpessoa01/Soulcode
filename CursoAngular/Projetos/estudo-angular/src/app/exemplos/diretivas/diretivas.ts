@@ -1,10 +1,11 @@
 import { Component } from "@angular/core";
 import { Aluno } from "../aluno";
 import { FormsModule } from "@angular/forms";
+import { NgClass, NgStyle } from "@angular/common";
 
 @Component({
   selector: "app-diretivas",
-  imports: [FormsModule],
+  imports: [FormsModule, NgClass, NgStyle],
   templateUrl: "./diretivas.html",
   styleUrl: "./diretivas.css"
 })
@@ -50,4 +51,8 @@ export class Diretivas {
   opcoes: string[] = ["gatinho", "cachorrinho", "passarinho", "peixinho"];
 
   opcaoSelecionada: string = "nenhum";
+
+  linhaHover: number | null = null;
+
+  corRealce = "2px dashed #4caf50";
 }

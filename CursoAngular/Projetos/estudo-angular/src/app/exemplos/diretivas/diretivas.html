@@ -42,12 +42,26 @@
     </tr>
   </thead>
   <tbody>
+    <!-- Exercício em aula [PAUSE O VÍDEO]: Realce  linha com estilo caso o aluno possua nota entre 7.5 e 10 -->
     @for (aluno of alunos; track aluno.email; let i = $index) {
-      <tr>
+      <tr
+        (mouseenter)="linhaHover = i"
+        (mouseleave)="linhaHover = null"
+        [ngStyle]="{
+          'background-color':
+            linhaHover === i ? '#ddd' : i % 2 === 0 ? '#f2f2f2' : 'transparent',
+          transition: 'background-color 0.4s ease',
+          outline: aluno.media >= 7.5 && aluno.media <= 10 ? corRealce : 'none'
+        }"
+      >
         <td>{{ i + 1 }}</td>
         <td>{{ aluno.nome }}</td>
         <td>{{ aluno.email }}</td>
-        <td>{{ aluno.media }}</td>
+        <td
+          [ngClass]="{ 'aprovado': aluno.media >= 7, 'reprovado': aluno.media < 7 }"
+        >
+          {{ aluno.media }}
+        </td>
         <td>
           <button
             [disabled]="aluno.media < 7"
