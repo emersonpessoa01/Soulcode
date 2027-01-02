@@ -42,7 +42,8 @@
     </tr>
   </thead>
   <tbody>
-    <!-- Exercício em aula [PAUSE O VÍDEO]: Realce  linha com estilo caso o aluno possua nota entre 7.5 e 10 -->
+    <!-- Exercício em aula [PAUSE O VÍDEO]: Realce  linha com estilo caso o aluno
+     possua nota entre 7.5 e 10 -->
     @for (aluno of alunos; track aluno.email; let i = $index) {
       <tr
         (mouseenter)="linhaHover = i"

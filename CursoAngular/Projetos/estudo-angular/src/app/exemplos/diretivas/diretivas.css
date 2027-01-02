@@ -3,6 +3,8 @@
   border-collapse: separate;
   border-spacing: 0;
   width: 100%;
+  padding-block: 12px;
+  margin-bottom: 6px;
 }
 .table-alunos td,
 .table-alunos th {
